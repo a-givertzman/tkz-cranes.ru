@@ -1,0 +1,79 @@
+# ==========================================
+# Сборщик (Gulp) и скомпилированные файлы
+# ==========================================
+dist/
+build/
+public/
+.gulp/
+.tmp/
+*.min.js
+*.min.css
+*.map
+
+# ==========================================
+# Зависимости и менеджеры пакетов
+# ==========================================
+node_modules/
+bower_components/
+.pnp
+.pnp.js
+.yarn/
+
+# ==========================================
+# Логи, кэш и временные файлы
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.cache/
+.parcel-cache/
+.eslintcache
+.stylelintcache
+*.tsbuildinfo
+
+# ==========================================
+# Переменные окружения и секреты
+# ==========================================
+.env
+.env.local
+.env.*.local
+
+# ==========================================
+# Редакторы кода и IDE
+# ==========================================
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.sublime-workspace
+*.sublime-project
+
+# ==========================================
+# Операционные системы
+# ==========================================
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
